@@ -1,0 +1,128 @@
+{
+  "store": {
+    "name": "Toko Maslikan",
+    "tagline": "Kebutuhan pilihan, pesan mudah langsung melalui WhatsApp.",
+    "logo": "",
+    "favicon": "",
+    "currency": "IDR",
+    "currencySymbol": "Rp"
+  },
+  "design": {
+    "theme": "light",
+    "primaryColor": "#176B45",
+    "accentColor": "#E5A33D",
+    "successColor": "#16834A",
+    "dangerColor": "#D64545",
+    "bgColor": "#F5F8F4",
+    "cardColor": "#FFFFFF",
+    "headingFont": "DM Sans",
+    "bodyFont": "DM Sans",
+    "borderRadius": "16",
+    "buttonStyle": "rounded",
+    "heroStyle": "gradient",
+    "cardHoverEffect": "lift",
+    "productColumns": 4
+  },
+  "announcement": {
+    "enabled": true,
+    "text": "Pesan mudah • Konfirmasi langsung melalui WhatsApp",
+    "bgColor": "#176B45",
+    "textColor": "#FFFFFF"
+  },
+  "hero": {
+    "enabled": true,
+    "headline": "Belanja Lebih Mudah di Toko Maslikan",
+    "subheadline": "Temukan produk pilihan dan pesan langsung kepada kami melalui WhatsApp.",
+    "ctaText": "Lihat Produk",
+    "ctaUrl": "#products",
+    "backgroundImage": ""
+  },
+  "contact": {
+    "channels": {
+      "whatsapp": "6285171090220",
+      "telegram": "",
+      "instagram": "",
+      "facebook": "",
+      "email": "",
+      "phone": "",
+      "twitter": ""
+    },
+    "primaryChannel": "whatsapp",
+    "checkoutChannels": [
+      "whatsapp"
+    ],
+    "orderMessage": "Halo, saya ingin memesan produk berikut:",
+    "floatingButton": true,
+    "floatingChannel": "whatsapp"
+  },
+  "checkout": {
+    "paymentMethod": "social",
+    "deliveryNote": "Pesanan akan dikonfirmasi melalui WhatsApp sebelum diproses.",
+    "showOrderId": true,
+    "thankYouMessage": "Terima kasih. Silakan kirim pesan WhatsApp untuk konfirmasi pesanan.",
+    "requirePhone": true,
+    "requireEmail": false,
+    "defaultCountry": "Indonesia"
+  },
+  "payments": {
+    "methods": {
+      "cod": false,
+      "social": true,
+      "stripe": false,
+      "paypal": false,
+      "razorpay": false
+    },
+    "order": [
+      "social"
+    ],
+    "stripe": {
+      "publishableKey": ""
+    },
+    "paypal": {
+      "clientId": "",
+      "currency": "IDR"
+    },
+    "razorpay": {
+      "keyId": ""
+    }
+  },
+  "congrats": {
+    "heading": "Pesanan siap dikonfirmasi",
+    "message": "Terima kasih telah berbelanja. Kami akan membantu konfirmasi pesanan melalui WhatsApp.",
+    "imageUrl": "",
+    "videoUrl": "",
+    "audioUrl": ""
+  },
+  "features": {
+    "search": true,
+    "categories": true,
+    "cart": true,
+    "relatedProducts": true,
+    "productSpecs": true,
+    "stockBadge": true,
+    "floatingContact": true,
+    "recentlyViewed": true
+  },
+  "api": {},
+  "footer": {
+    "tagline": "Belanja mudah, layanan ramah.",
+    "showPoweredBy": false
+  },
+  "about": {
+    "story": "Toko Maslikan menyediakan produk pilihan dengan proses pemesanan yang mudah dan komunikasi langsung melalui WhatsApp.",
+    "mission": "Memberikan pengalaman belanja yang jelas, praktis, dan mudah dihubungi."
+  },
+  "business": {
+    "legalName": "Toko Maslikan",
+    "address": "",
+    "supportEmail": "",
+    "supportPhone": "6285171090220",
+    "returnsWindowDays": "7",
+    "shippingNote": "Ongkos kirim dan estimasi pengiriman dikonfirmasi melalui WhatsApp."
+  },
+  "legal": {
+    "privacyNotes": "Data kontak dan alamat yang dikirim digunakan untuk memproses dan mengonfirmasi pesanan.",
+    "termsNotes": "Pesanan dianggap masuk setelah dikonfirmasi oleh penjual melalui WhatsApp.",
+    "returnsNotes": "Ketentuan penukaran atau pengembalian barang dibicarakan sebelum pesanan diproses."
+  }
+}
